@@ -49,7 +49,7 @@ export function RegisterPage() {
     // The server answers the same way whether or not the email was already registered,
     // so this message must not claim that a new account was created for sure.
     return (
-      <div className="narrow">
+      <div className="narrow auth">
         <h1>Paldies!</h1>
         <p>Reģistrācija pieņemta. Tagad vari pieslēgties ar savu e-pastu un paroli.</p>
         <Link to="/pieslegties" className="button">
@@ -60,7 +60,7 @@ export function RegisterPage() {
   }
 
   return (
-    <div className="narrow">
+    <div className="narrow auth">
       <h1>Izveidot kontu</h1>
       <form onSubmit={submit} className="form">
         <label>

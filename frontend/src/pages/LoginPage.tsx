@@ -59,7 +59,7 @@ export function LoginPage() {
 
   if (step === 'mfa') {
     return (
-      <div className="narrow">
+      <div className="narrow auth">
         <h1>Divpakāpju pārbaude</h1>
         <p className="muted">
           Ievadi 6 ciparu kodu no autentifikācijas lietotnes. Ja tālrunis nav pieejams, ievadi vienu no saviem
@@ -88,7 +88,7 @@ export function LoginPage() {
   }
 
   return (
-    <div className="narrow">
+    <div className="narrow auth">
       <h1>Pieslēgties</h1>
       {sessionExpired && (
         <div className="notice notice-warning">Sesija beidzās. Lūdzu, pieslēdzies vēlreiz.</div>
